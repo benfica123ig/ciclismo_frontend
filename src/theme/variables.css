@@ -1,0 +1,303 @@
+/* ==========================================================
+   VELOX DESIGN SYSTEM — Dark-first premium cycling platform
+   ========================================================== */
+
+/* ── Design Tokens ── */
+:root {
+  /* Brand */
+  --v-blue:        #3B82F6;
+  --v-blue-dim:    #1D4ED8;
+  --v-blue-glow:   rgba(59,130,246,0.18);
+  --v-orange:      #F97316;
+  --v-orange-dim:  #C2410C;
+
+  /* Backgrounds */
+  --v-bg:          #0A0A0A;
+  --v-surface:     #111111;
+  --v-surface-2:   #1A1A1A;
+  --v-surface-3:   #222222;
+
+  /* Borders */
+  --v-border:      #1F1F1F;
+  --v-border-2:    #2A2A2A;
+
+  /* Text */
+  --v-text:        #FFFFFF;
+  --v-text-2:      #A1A1AA;
+  --v-text-3:      #52525B;
+
+  /* Status */
+  --v-green:       #22C55E;
+  --v-red:         #EF4444;
+  --v-yellow:      #EAB308;
+
+  /* Medals */
+  --v-gold:        #FFD700;
+  --v-silver:      #C0C0C0;
+  --v-bronze:      #CD7F32;
+
+  /* Radii */
+  --v-r-sm:  8px;
+  --v-r-md:  14px;
+  --v-r-lg:  20px;
+  --v-r-xl:  28px;
+
+  /* Spacing */
+  --v-sp-xs: 6px;
+  --v-sp-sm: 10px;
+  --v-sp-md: 16px;
+  --v-sp-lg: 24px;
+  --v-sp-xl: 36px;
+
+  /* Transitions */
+  --v-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/** Ionic CSS Variables **/
+:root {
+  /** primary **/
+  --ion-color-primary: #3B82F6;
+  --ion-color-primary-rgb: 56, 128, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #3171e0;
+  --ion-color-primary-tint: #4c8dff;
+
+  /** secondary **/
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-secondary-rgb: 61, 194, 255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #36abe0;
+  --ion-color-secondary-tint: #50c8ff;
+
+  /** tertiary **/
+  --ion-color-tertiary: #5260ff;
+  --ion-color-tertiary-rgb: 82, 96, 255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #4854e0;
+  --ion-color-tertiary-tint: #6370ff;
+
+  /** success **/
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /** warning **/
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /** danger **/
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235, 68, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  /** dark **/
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+
+  /** medium **/
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /** light **/
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  --ion-toolbar-background: var(--v-surface);
+  --ion-toolbar-color: var(--v-text);
+  --ion-background-color: var(--v-bg);
+  --ion-background-color-rgb: 10,10,10;
+  --ion-text-color: var(--v-text);
+  --ion-text-color-rgb: 255,255,255;
+  --ion-item-background: var(--v-surface);
+  --ion-card-background: var(--v-surface-2);
+  --ion-border-color: var(--v-border);
+}
+
+/* Global surface reset — uses CSS vars so theme toggle works */
+ion-content {
+  --background: var(--v-bg);
+  --color: var(--v-text);
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+ion-header, ion-toolbar {
+  --background: var(--v-surface);
+  --border-color: var(--v-border);
+  --color: var(--v-text);
+}
+
+ion-item {
+  --background: var(--v-surface-2);
+  --color: var(--v-text);
+  --border-color: var(--v-border);
+}
+
+ion-list {
+  --background: transparent;
+  background: transparent;
+}
+
+ion-input {
+  --background: var(--v-surface-2);
+  --color: var(--v-text);
+  --placeholder-color: var(--v-text-3);
+}
+
+/* ── Toolbar ── */
+.velox-header {
+  --background: var(--v-surface);
+  --border-color: var(--v-border);
+  transition: background 0.25s ease;
+}
+
+.velox-toolbar {
+  --background: var(--v-surface);
+  --color: var(--v-text);
+  --border-color: var(--v-border);
+  --min-height: 56px;
+  padding: 0 4px;
+}
+
+.velox-brand {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #3B82F6;
+}
+
+.velox-page-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--v-text);
+}
+
+.velox-menu-btn {
+  --color: #A1A1AA;
+  --padding-start: 8px;
+  --padding-end: 8px;
+}
+
+
+.custom-tab-bar {
+  position: relative;
+  background: rgba(255, 255, 255, 0.8); /* Fundo translúcido */
+  backdrop-filter: blur(10px); /* Efeito de vidro fosco */
+  padding: 10px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.custom-tab-bar ion-tab-button {
+  flex-grow: 1;
+  position: relative;
+  color: #555;
+  transition: color 0.3s ease-in-out;
+}
+
+.custom-tab-bar ion-tab-button:hover,
+.custom-tab-bar ion-tab-button:focus {
+  color: #0b3b5f; /* Azul escuro para foco/hover */
+}
+
+.custom-tab-bar ion-icon {
+  font-size: 1.4rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.custom-tab-bar ion-tab-button:hover ion-icon,
+.custom-tab-bar ion-tab-button:focus ion-icon {
+  transform: scale(1.2); /* Efeito de zoom nos ícones */
+}
+
+/* Indicador deslizante */
+.active-indicator {
+  position: absolute;
+  bottom: 0;
+  width: 20%;
+  height: 4px;
+  background: #0b3b5f; /* Azul escuro */
+  border-radius: 2px;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Movendo o indicador conforme a aba ativa */
+ion-tab-button[tab="home"]:checked ~ .active-indicator {
+  transform: translateX(0%);
+}
+
+ion-tab-button[tab="profile"]:checked ~ .active-indicator {
+  transform: translateX(100%);
+}
+
+ion-tab-button[tab="forum"]:checked ~ .active-indicator {
+  transform: translateX(200%);
+}
+
+ion-tab-button[tab="chat"]:checked ~ .active-indicator {
+  transform: translateX(300%);
+}
+
+ion-tab-button[tab="pages"]:checked ~ .active-indicator {
+  transform: translateX(400%);
+}
+/* theme/variables.css */
+ion-split-pane {
+  --side-max-width: 250px;
+  width: 100%;
+  height: 100vh;
+}
+
+#main-content {
+  width: 100%;
+  height: 100vh;
+  background: #fff;
+  overflow: hidden;
+}
+
+ion-app,
+ion-content {
+  --background: #fff;
+}
+
+ion-menu {
+  --max-width: 250px;
+}
+
+@media (min-width: 769px) {
+  ion-menu[type="push"] {
+    --width: 250px;
+    display: none; /* Começa escondido em desktop */
+  }
+}
+
+@media (max-width: 768px) {
+  ion-menu[type="overlay"] {
+    --width: 100%;
+  }
+}

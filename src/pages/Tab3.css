@@ -1,0 +1,225 @@
+/* Tab3.css */
+
+/* Estilos gerais da página */
+.forum-content {
+  padding: 16px;
+  background-color: #f5f8fa;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* Botão flutuante "+" */
+.fab-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  --background: #1da1f2;
+  --color: white;
+}
+
+/* Estilo do modal */
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+  margin-top: 20vh;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Removido .modal-header, pois agora usamos o Toolbar */
+
+/* Removido ion-title, pois o título é gerido pelo Toolbar */
+
+ion-item {
+  margin-bottom: 16px;
+}
+
+ion-textarea {
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+ion-input {
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+ion-button {
+  --background: #1da1f2;
+  --border-radius: 20px;
+  --color: white;
+}
+
+/* Estilo da lista de posts */
+.post-list {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Estilo de cada post */
+.post {
+  background-color: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: background-color 0.2s;
+}
+
+.post:hover {
+  background-color: #f7f9fa;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+}
+
+.author-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.author-placeholder {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #657786;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+.author-name {
+  font-weight: bold;
+  color: #14171a;
+  margin-right: 8px;
+}
+
+.post-date,
+.comment-date {
+  font-size: 0.85rem;
+  color: #657786;
+}
+
+.post-content h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #14171a;
+  margin: 8px 0;
+}
+
+.post-content p {
+  font-size: 0.95rem;
+  color: #14171a;
+  margin: 8px 0;
+}
+
+.post-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  margin: 8px 0;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.post-actions ion-button {
+  --background: transparent;
+  --color: #657786;
+  font-size: 0.9rem;
+}
+
+.post-actions ion-button[disabled] {
+  --color: #1da1f2;
+}
+
+.post-actions ion-icon {
+  margin-right: 4px;
+}
+
+.popover-content {
+  padding: 8px;
+}
+
+/* Estilo dos comentários */
+.comments-list {
+  max-height: 50vh;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.comment {
+  border-bottom: 1px solid #e1e8ed;
+  padding: 10px 0;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.comment-content p {
+  font-size: 0.9rem;
+  color: #14171a;
+  margin: 8px 0;
+}
+
+.comment-actions {
+  display: flex;
+  align-items: center;
+}
+
+.comment-actions ion-button {
+  --background: transparent;
+  --color: #657786;
+  font-size: 0.85rem;
+}
+
+.comment-actions ion-button[disabled] {
+  --color: #1da1f2;
+}
+
+.comment-actions ion-icon {
+  margin-right: 4px;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment-form ion-textarea {
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 8px;
+}

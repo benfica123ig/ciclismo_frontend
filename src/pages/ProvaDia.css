@@ -1,0 +1,97 @@
+.prova-dia-content {
+  --background: var(--v-bg);
+  --overflow: hidden;
+}
+
+/* IonContent fills the page; we use a flex column layout inside */
+.prova-dia-content::part(scroll) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* Outer wrapper: full height flex column */
+.prova-dia-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Top control panel: scrollable, fixed max-height */
+.prova-dia-panel {
+  flex-shrink: 0;
+  overflow-y: auto;
+  max-height: 52vh;
+  padding: 0 16px 8px;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Map wrapper: takes all remaining space */
+.terceira-map-wrapper {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: var(--v-surface);
+  border-top: 1px solid var(--v-border);
+  overflow: hidden;
+}
+
+/* Map fills entire wrapper */
+.terceira-map {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.terceira-map .leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #dbe8f4;
+}
+
+.terceira-map .leaflet-tooltip {
+  font-weight: 700;
+  font-size: 12px;
+  color: #10233a;
+  border-radius: 8px;
+  border: 1px solid #d0d9e4;
+  padding: 4px 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.14);
+  white-space: nowrap;
+}
+
+/* Floating legend on top of map */
+.mapa-legend {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  gap: 10px;
+  background: rgba(255,255,255,0.92);
+  border-radius: 20px;
+  padding: 7px 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  backdrop-filter: blur(6px);
+}
+
+.mapa-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.mapa-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}

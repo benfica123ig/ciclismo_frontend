@@ -1,0 +1,163 @@
+/* Estilos gerais */
+ion-page {
+  background: transparent;
+}
+
+/* Ajustar o IonContent */
+ion-content {
+  --padding-start: 30px;
+  --padding-end: 30px;
+  --padding-top: 90px;
+  --padding-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+ion-content > div {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.equipa-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #ddd;
+}
+
+.equipa-card .equipa-image {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 15px;
+  border: 4px solid #0b3b5f;
+  overflow: hidden;
+}
+
+.item-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.item-actions ion-button {
+  flex: 1;
+}
+
+ion-label {
+  flex-grow: 1;
+  margin-left: 20px;
+}
+
+ion-label h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0b3b5f;
+  margin-bottom: 12px;
+}
+
+ion-label p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.add-button {
+  --background: #0b3b5f;
+  --color: white;
+  --border-radius: 20px;
+  margin: 20px 0;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-button:hover {
+  --background: #1e4d6d;
+  transform: scale(1.02);
+}
+
+.equipas-top-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.equipas-search {
+  flex: 1;
+  --background: #ffffff;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  border: 1px solid #d5d5d5;
+  border-radius: 10px;
+}
+
+.refresh-button {
+  --background: #3d7ea6;
+  --color: #fff;
+  min-width: 120px;
+}
+
+.loading-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px 0;
+}
+
+ion-button {
+  margin-top: 15px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+ion-button[color="primary"] {
+  --background: #0b3b5f;
+}
+
+ion-modal {
+  --background: #f9f9f9;
+  --padding-start: 30px;
+  --padding-end: 30px;
+  --padding-top: 30px;
+  --padding-bottom: 30px;
+  --max-width: 700px;
+  --border-radius: 12px;
+  margin: 0 auto;
+}
+
+.error-message {
+  color: #8a5a00;
+  text-align: center;
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .equipas-top-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .refresh-button {
+    width: 100%;
+  }
+
+  .equipa-card .equipa-image {
+    width: 90px;
+    height: 90px;
+  }
+}

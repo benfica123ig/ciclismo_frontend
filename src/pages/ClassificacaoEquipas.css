@@ -1,0 +1,341 @@
+/* ── Design tokens ───────────────────────────────────────── */
+:root {
+  --ce-bg:        #0a0a0a;
+  --ce-surface:   #111111;
+  --ce-surface-2: #1a1a1a;
+  --ce-surface-3: #242424;
+  --ce-border:    #2a2a2a;
+  --ce-text:      #f0f0f0;
+  --ce-text-2:    #8a9099;
+  --ce-text-3:    #50555e;
+  --ce-blue:      #3B82F6;
+  --ce-blue-dim:  rgba(59, 130, 246, 0.15);
+  --ce-green:     #22C55E;
+  --ce-gold:      #FFD700;
+  --ce-silver:    #C0C0C0;
+  --ce-bronze:    #CD7F32;
+  --ce-gold-dim:  rgba(255, 215, 0, 0.12);
+  --ce-silver-dim:rgba(192, 192, 192, 0.1);
+  --ce-bronze-dim:rgba(205, 127, 50, 0.1);
+}
+
+/* ── Page ────────────────────────────────────────────────── */
+.ce-content {
+  --background: var(--ce-bg);
+  --color:      var(--ce-text);
+}
+
+.ce-container {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 0 16px 100px;
+}
+
+/* ── Page header ─────────────────────────────────────────── */
+.ce-header {
+  text-align: center;
+  padding: 28px 0 22px;
+}
+
+.ce-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--ce-blue);
+  margin-bottom: 6px;
+}
+
+.ce-title {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--ce-text);
+  margin: 0 0 6px;
+  letter-spacing: -0.5px;
+}
+
+.ce-subtitle {
+  font-size: 0.85rem;
+  color: var(--ce-text-2);
+  margin: 0;
+}
+
+/* ── Summary bar ─────────────────────────────────────────── */
+.ce-summary {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.ce-summary-chip {
+  flex: 1;
+  background: var(--ce-surface);
+  border: 1px solid var(--ce-border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+.ce-summary-value {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--ce-text);
+}
+
+.ce-summary-value--leader {
+  font-size: 0.95rem;
+  color: var(--ce-gold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ce-summary-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ce-text-3);
+  margin-top: 2px;
+}
+
+/* ── List ────────────────────────────────────────────────── */
+.ce-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── Team card ───────────────────────────────────────────── */
+.ce-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.18s ease;
+}
+
+.ce-card:active {
+  transform: scale(0.99);
+}
+
+/* Medal variants */
+.ce-card--gold {
+  background: linear-gradient(140deg, rgba(255, 215, 0, 0.14) 0%, var(--ce-surface) 60%);
+  border: 1px solid rgba(255, 215, 0, 0.35);
+  box-shadow: 0 8px 32px rgba(255, 215, 0, 0.12);
+}
+
+.ce-card--silver {
+  background: linear-gradient(140deg, rgba(192, 192, 192, 0.12) 0%, var(--ce-surface) 60%);
+  border: 1px solid rgba(192, 192, 192, 0.28);
+  box-shadow: 0 6px 24px rgba(192, 192, 192, 0.08);
+}
+
+.ce-card--bronze {
+  background: linear-gradient(140deg, rgba(205, 127, 50, 0.12) 0%, var(--ce-surface) 60%);
+  border: 1px solid rgba(205, 127, 50, 0.28);
+  box-shadow: 0 6px 24px rgba(205, 127, 50, 0.08);
+}
+
+.ce-card--default {
+  background: var(--ce-surface);
+  border: 1px solid var(--ce-border);
+}
+
+/* ── Card top accent line ────────────────────────────────── */
+.ce-card--gold::before   { content: ""; display: block; height: 2px; background: linear-gradient(90deg, transparent, var(--ce-gold), transparent); }
+.ce-card--silver::before { content: ""; display: block; height: 2px; background: linear-gradient(90deg, transparent, var(--ce-silver), transparent); }
+.ce-card--bronze::before { content: ""; display: block; height: 2px; background: linear-gradient(90deg, transparent, var(--ce-bronze), transparent); }
+
+/* ── Card inner ──────────────────────────────────────────── */
+.ce-card-inner {
+  padding: 14px 14px 14px;
+}
+
+/* ── Top row ─────────────────────────────────────────────── */
+.ce-top-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ce-badge {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--ce-surface-2);
+  border: 1px solid var(--ce-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--ce-text-3);
+}
+
+.ce-medal-emoji {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(255, 200, 0, 0.35));
+}
+
+.ce-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.ce-team-name {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ce-team-name--gold   { color: var(--ce-gold); }
+.ce-team-name--silver { color: var(--ce-silver); }
+.ce-team-name--bronze { color: var(--ce-bronze); }
+.ce-team-name--default{ color: var(--ce-text); }
+
+.ce-members {
+  font-size: 12px;
+  color: var(--ce-text-3);
+  margin: 0;
+}
+
+.ce-pts-display {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.ce-pts-value {
+  display: block;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.ce-pts-value--gold   { color: var(--ce-gold); }
+.ce-pts-value--silver { color: var(--ce-silver); }
+.ce-pts-value--bronze { color: var(--ce-bronze); }
+.ce-pts-value--default{ color: var(--ce-text); }
+
+.ce-pts-label {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ce-text-3);
+  margin-top: 2px;
+}
+
+/* ── Divider ─────────────────────────────────────────────── */
+.ce-divider {
+  height: 1px;
+  background: var(--ce-border);
+  margin: 0 0 12px;
+  opacity: 0.5;
+}
+
+/* ── Controls row ────────────────────────────────────────── */
+.ce-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.ce-btn-stepper {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--ce-border);
+  background: var(--ce-surface-2);
+  color: var(--ce-text-2);
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s;
+  line-height: 1;
+}
+
+.ce-btn-stepper:active {
+  background: var(--ce-surface-3);
+  color: var(--ce-text);
+}
+
+.ce-input {
+  --background: var(--ce-surface-2);
+  --color:      var(--ce-text);
+  --border-radius: 10px;
+  --padding-start: 0;
+  --padding-end:   0;
+  --text-align:    center;
+  flex: 1;
+  font-weight: 800;
+  font-size: 16px;
+  border: 1px solid var(--ce-border);
+  border-radius: 10px;
+  height: 38px;
+}
+
+.ce-btn-save {
+  height: 38px;
+  min-width: 80px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 0 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--ce-blue) 0%, #1D4ED8 100%);
+  box-shadow: 0 3px 12px rgba(59, 130, 246, 0.3);
+  transition: background 0.25s, box-shadow 0.25s, transform 0.12s;
+}
+
+.ce-btn-save--saved {
+  background: linear-gradient(135deg, var(--ce-green) 0%, #15803d 100%);
+  box-shadow: 0 3px 12px rgba(34, 197, 94, 0.3);
+}
+
+.ce-btn-save:active {
+  transform: scale(0.95);
+}
+
+/* ── Empty state ─────────────────────────────────────────── */
+.ce-empty {
+  text-align: center;
+  padding: 70px 24px;
+  color: var(--ce-text-3);
+}
+
+.ce-empty-icon {
+  display: block;
+  font-size: 3.5rem;
+  margin-bottom: 14px;
+}
+
+.ce-empty-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ce-text-2);
+  margin: 0 0 6px;
+}
+
+.ce-empty-sub {
+  font-size: 13px;
+  margin: 0;
+}

@@ -1,0 +1,171 @@
+/* Forçar visual padrão do Ionic para todos os botões nesta página */
+ion-button, ion-button[color="primary"], ion-button[color] {
+  all: unset;
+  display: inline-block;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: inherit;
+  background: var(--ion-color-primary, #3880ff);
+  color: var(--ion-color-primary-contrast, #fff);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 1.2em;
+  margin: 0.5em 0;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: none;
+  text-transform: none;
+}
+
+ion-button:hover, ion-button:focus {
+  background: var(--ion-color-primary-shade, #3171e0);
+  color: var(--ion-color-primary-contrast, #fff);
+  box-shadow: none;
+  outline: none;
+  transform: none;
+}
+/* Estilos gerais */
+ion-page {
+  background-color: #e0e0e0; /* Mudando o fundo da página para um tom mais suave */
+}
+
+/* Ajustar o IonContent para não ser sobreposto pelo Toolbar */
+ion-content {
+  --padding-start: 30px;
+  --padding-end: 30px;
+  --padding-top: 90px; /* Ajuste para a altura do Toolbar (60px + margem extra) */
+  --padding-bottom: 30px;
+  display: flex;
+  justify-content: center; /* Centralizar horizontalmente */
+  align-items: center; /* Centralizar verticalmente */
+  min-height: 100vh; /* Garantir que o conteúdo ocupe a altura total da tela */
+}
+
+/* Centralizar o conteúdo dentro do IonContent */
+ion-content > div {
+  width: 100%;
+  max-width: 800px; /* Limitar a largura máxima para melhor legibilidade */
+  margin: 0 auto; /* Centralizar horizontalmente */
+}
+
+.piloto-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #ddd;
+}
+
+.piloto-image {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 15px;
+  border: 4px solid #0b3b5f;
+  overflow: hidden;
+}
+
+.item-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.item-actions ion-button {
+  flex: 1;
+}
+
+ion-label {
+  flex-grow: 1;
+  margin-left: 20px;
+}
+
+ion-label h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0b3b5f;
+  margin-bottom: 12px;
+}
+
+ion-label p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Estilo do botão "Adicionar Empresa" */
+.add-button {
+  --background: #0b3b5f;
+  --color: white;
+  --border-radius: 20px;
+  margin: 20px 0;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-button:hover {
+  --background: #1e4d6d;
+  transform: scale(1.02);
+}
+
+/* ion-button estilos removidos para garantir padrão Ionic */
+
+ion-modal {
+  --background: #f9f9f9;
+  --padding-start: 30px;
+  --padding-end: 30px;
+  --padding-top: 30px;
+  --padding-bottom: 30px;
+  --max-width: 700px;
+  --border-radius: 12px;
+  margin: 0 auto;
+}
+
+/* Ajustar o IonContent dentro do IonModal para não ser sobreposto pelo Toolbar */
+ion-modal ion-content {
+  --padding-top: 90px; /* Ajuste para a altura do Toolbar (60px + margem extra) */
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --padding-bottom: 20px;
+}
+
+ion-item {
+  --background: transparent;
+  --border-color: #e1e8ed;
+  margin-bottom: 10px;
+}
+
+ion-input,
+ion-textarea,
+ion-select {
+  --background: #f1f1f1;
+  --border-radius: 8px;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+ion-button[expand="full"] {
+  margin-top: 15px;
+}
+
+.error-message {
+  color: #ff0000;
+  text-align: center;
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .piloto-image {
+    width: 90px;
+    height: 90px;
+  }
+}

@@ -1,0 +1,92 @@
+.custom-toolbar {
+  --background: linear-gradient(90deg, #4CAF50, #66BB6A);
+  --color: white;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed; /* Fixa a toolbar no topo */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Garante que fique acima do conteúdo */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.custom-toolbar ion-title {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  flex-grow: 1;
+}
+
+.custom-toolbar ion-button {
+  --color: white;
+  --color-hover: #FFD700;
+  --color-activated: #FFF176;
+  font-size: 0.9rem;
+  margin-left: 10px; /* Espaçamento entre botões */
+}
+
+/* Estilo do hambúrguer */
+.hamburger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .custom-toolbar {
+    padding: 8px 10px;
+  }
+  .custom-toolbar ion-title {
+    font-size: 1rem;
+  }
+  .custom-toolbar ion-button {
+    font-size: 0.8rem;
+    margin-left: 5px; /* Menos espaço em mobile */
+  }
+}
+
+/* Ajuste para o conteúdo não ficar sobreposto pela toolbar fixa */
+ion-content {
+  --padding-top: 60px; /* Altura da toolbar + margem */
+}
+
+.profile-button {
+  padding: 0;
+  min-width: unset;
+  background: transparent;
+}
+
+.profile-img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}

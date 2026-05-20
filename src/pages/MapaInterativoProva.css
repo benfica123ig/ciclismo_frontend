@@ -1,0 +1,313 @@
+/* ─── Page background ──────────────────────────────────────────── */
+.mapa-race-content {
+  --background: var(--v-bg);
+}
+
+/* Full-height flex column — required for Leaflet to get a fixed-size container */
+.mapa-race-content::part(scroll) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ─── Top control panel ─────────────────────────────────────────── */
+.mapa-race-panel {
+  flex-shrink: 0;
+  margin: 10px 10px 0;
+  background: var(--v-surface);
+  border: 1px solid var(--v-border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  position: relative;
+  z-index: 20;
+}
+
+.mapa-race-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.mapa-race-panel-bar {
+  width: 4px;
+  height: 22px;
+  border-radius: 4px;
+  background: #F59E0B;
+  flex-shrink: 0;
+}
+
+.mapa-race-panel-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--v-text);
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+/* ─── Input row ─────────────────────────────────────────────────── */
+.mapa-race-input-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mapa-race-input-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--v-text-3);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.mapa-race-input {
+  flex: 1;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--v-border);
+  background: var(--v-surface-2, var(--v-bg));
+  color: var(--v-text);
+  font-size: 14px;
+  font-weight: 600;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.mapa-race-input:focus {
+  border-color: #3B82F6;
+}
+
+.mapa-race-btn-search {
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #3B82F6;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ─── Action buttons ─────────────────────────────────────────────── */
+.mapa-race-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.mapa-race-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--v-border);
+  background: var(--v-surface-2, var(--v-bg));
+  color: var(--v-text);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.mapa-race-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.mapa-race-btn-start {
+  background: #22C55E;
+  border-color: #22C55E;
+  color: #fff;
+}
+
+.mapa-race-btn-pause {
+  background: #F59E0B;
+  border-color: #F59E0B;
+  color: #1a1a1a;
+}
+
+.mapa-race-btn-reset {
+  background: transparent;
+  border: 1px solid var(--v-border);
+  color: var(--v-text-2);
+}
+
+/* ─── Status info bar ───────────────────────────────────────────── */
+.mapa-race-info {
+  background: var(--v-surface-2, var(--v-bg));
+  border: 1px solid var(--v-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mapa-race-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mapa-race-info-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--v-text-3);
+}
+
+.mapa-race-info-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--v-text);
+  text-align: right;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mapa-race-info-winner {
+  color: #F59E0B;
+}
+
+/* ─── Progress bar ──────────────────────────────────────────────── */
+.mapa-race-progress-wrap {
+  margin-top: 2px;
+}
+
+.mapa-race-progress-track {
+  height: 6px;
+  border-radius: 99px;
+  background: var(--v-border);
+  overflow: hidden;
+}
+
+.mapa-race-progress-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #3B82F6, #22C55E);
+  transition: width 0.1s linear;
+}
+
+/* ─── Map wrapper — fills remaining vertical space ──────────────── */
+.mapa-race-wrapper {
+  flex: 1;
+  margin: 8px 10px 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--v-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  min-height: 0;
+}
+
+.mapa-race-map {
+  height: 100%;
+  width: 100%;
+}
+
+/* ─── Legend — overlaid on map bottom-left ───────────────────────── */
+.mapa-race-legend {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 800;
+  border: 1px solid var(--v-border);
+  border-radius: 12px;
+  background: rgba(var(--v-surface-rgb, 30, 30, 34), 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 10px 12px;
+  max-height: 160px;
+  max-width: 220px;
+  overflow: auto;
+}
+
+.mapa-race-legend-header {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--v-text-3);
+  margin-bottom: 10px;
+}
+
+.mapa-race-legend-item {
+  display: grid;
+  grid-template-columns: 12px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--v-border);
+}
+
+.mapa-race-legend-item:last-child {
+  border-bottom: none;
+}
+
+.mapa-race-legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.12);
+  flex-shrink: 0;
+}
+
+.mapa-race-legend-name {
+  color: var(--v-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mapa-race-legend-progress {
+  color: var(--v-text-3);
+  font-weight: 700;
+  font-size: 12px;
+  background: var(--v-surface-2, var(--v-bg));
+  border: 1px solid var(--v-border);
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+/* ─── Loading ─────────────────────────────────────────────────────── */
+.mapa-race-loading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--v-text-3);
+  font-size: 13px;
+}
+
+/* ─── Rider tooltip ─────────────────────────────────────────────── */
+.mapa-race-rider-label {
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.mapa-race-rider-label::before {
+  border-top-color: rgba(15, 23, 42, 0.92);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .mapa-race-legend {
+    max-height: 120px;
+    max-width: 180px;
+    font-size: 12px;
+  }
+}

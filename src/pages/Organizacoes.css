@@ -1,0 +1,80 @@
+/* src/Organizacoes.css */
+
+/* Removido os estilos para ion-header e ion-toolbar, pois agora usamos o Toolbar */
+
+/* Minimal styling for the list to match the screenshot */
+ion-list {
+  padding: 0;
+}
+
+ion-item {
+  --background: #ffffff;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 0;
+  margin-bottom: 8px;
+}
+
+/* Ensure the label content matches the screenshot */
+ion-label h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+ion-label p {
+  font-size: 1rem;
+  color: #666;
+  margin: 2px 0;
+}
+
+/* Button styling to match the screenshot */
+ion-button {
+  --border-radius: 5px;
+  margin-left: 8px;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  font-size: 0.9rem;
+}
+
+/* Ensure buttons are visible */
+ion-button[color="primary"] {
+  --background: #3880ff;
+  --color: #ffffff;
+  display: inline-block !important;
+}
+
+ion-button[color="danger"] {
+  --background: #eb445a;
+  --color: #ffffff;
+  display: inline-block !important;
+}
+
+/* Error message */
+.error-message {
+  text-align: center;
+  color: red;
+  font-size: 1.2rem;
+  padding: 16px;
+}
+
+/* Modal styling */
+ion-modal {
+  --background: #ffffff;
+}
+
+/* Removido os estilos para ion-modal ion-toolbar, pois agora usamos o Toolbar */
+
+ion-modal ion-item {
+  --background: #f9f9f9;
+  margin-bottom: 8px;
+}
+
+ion-modal ion-label {
+  color: #000;
+}
+
+ion-footer ion-button {
+  --border-radius: 0;
+}
